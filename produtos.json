@@ -1,0 +1,14 @@
+[
+          {
+                    "nome": "Celular",
+                    "preco": 3000
+          },
+          {
+                    "nome": "Notbook",
+                    "preco": 5000
+          },
+          {
+                    "nome": "Televisão",
+                    "preco": 4000
+          }
+]
